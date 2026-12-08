@@ -1230,10 +1230,10 @@ Over the next six sections, we will run **five safe, quantitative experiments** 
 - **Digital kitchen scale** reading to $0.1\ \text{g}$ (available online for ~\$12–\$15; a $1\ \text{g}$ scale works for Labs 3–4, though $0.1\ \text{g}$ makes Lab 1 shine).
 - **Basic digital multimeter** (~\$12–\$18) for measuring DC voltage in Lab 5.
 - **Clear drinking glasses or mason jars**, measuring spoons/cup, kitchen thermometer (instant-read meat thermometer works great), timer (your phone), and safety glasses.
-- **Grocery reagents:** white distilled vinegar (5% acidity), baking soda ($\ce{NaHCO3}$), washing soda ($\ce{Na2CO3}$, laundry aisle—optional), one small head of red cabbage, table salt, table sugar, one box of effervescent antacid or vitamin C tablets, 3–4 lemons (or saltwater), 4 galvanized (zinc-coated) nails or washers, 4 pre-1982 copper pennies (or bare copper wire), alligator-clip test leads, and one cheap red LED.
+- **Grocery reagents:** white distilled vinegar (5% acidity), baking soda ($\ce{NaHCO3}$), washing soda ($\ce{Na2CO3}$, laundry aisle—optional), one small head of red cabbage, table salt, table sugar, one tube of effervescent vitamin C tablets, 3–4 lemons (or saltwater), 4 galvanized (zinc-coated) nails or washers, 4 pre-1982 copper pennies (or bare copper wire), alligator-clip test leads, and one cheap red LED.
 
 > [!NOTE]
-> **Safety check for Part 5:** Every ingredient in Labs 1–5 is household-grade, non-explosive, and safe to rinse down the sink with running water when finished. Still follow good lab habits: label your cups, don't drink your test solutions, wash your hands after handling washing soda or metal electrodes, and wear eye protection when pouring hot liquids or snapping tablets.
+> **Safety check for Part 5:** Every ingredient in Labs 1–5 is household-grade, non-explosive, and safe to rinse down the sink with running water when finished. Still follow good lab habits: label your cups, don't drink your test solutions, wash your hands after handling washing soda or metal electrodes, and wear eye protection when pouring hot liquids or snapping tablets. Treat hot sugar syrup in Lab 3 with extra respect: it sticks to skin and burns worse than boiling water.
 
 ---
 
@@ -1340,9 +1340,9 @@ If we dissolve **$300\ \text{g}$ of sugar in $100\ \text{mL}$ ($100\ \text{g}$) 
 
 #### Procedure (15 Minutes Active + 3–7 Days Crystal Growth)
 
-1. **Quick Comparison First:** Measure $50\ \text{mL}$ of room-temp water ($20\ ^\circ\text{C}$) into a glass. Add table salt in $5\ \text{g}$ increments while stirring until no more dissolves—you'll hit the saturation wall right around **$18\ \text{g}$** ($36\ \text{g}/100\ \text{g}$). Heat that same glass to ~$80\ ^\circ\text{C}$ and try adding $5\ \text{g}$ more salt: almost none of it dissolves!
+1. **Quick Comparison First:** Measure $50\ \text{mL}$ of room-temp water ($20\ ^\circ\text{C}$) into a glass. Add table salt in $5\ \text{g}$ increments while stirring until no more dissolves—you'll hit the saturation wall right around **$18\ \text{g}$** ($36\ \text{g}/100\ \text{g}$). Pour it into a small saucepan, warm it to ~$80\ ^\circ\text{C}$ (steaming, not boiling), and try adding $5\ \text{g}$ more salt: almost none of it dissolves!
 2. **Prepare the Seed Stick:** Wet a wooden bamboo skewer or cotton string, roll it in dry granulated sugar, and let it dry completely. Those dry grains are your **seed crystals**—without them, crystals grow randomly on the jar walls instead of your skewer.
-3. **Make the Supersaturated Syrup:** Bring $100\ \text{mL}$ ($100\ \text{g}$) of water to a gentle simmer in a clean saucepan. Stir in **$300\ \text{g}$** of white sugar in three batches until the liquid turns crystal-clear (no grainy cloudiness!). Turn off the heat and let it cool undisturbed for 15 minutes so it doesn't crack your glass jar or melt the seed grains.
+3. **Make the Supersaturated Syrup:** Bring $100\ \text{mL}$ ($100\ \text{g}$) of water to a gentle simmer in a clean saucepan. *(Adults only at the stove for this step: sugar syrup runs hotter than boiling water and sticks to skin, so it burns far worse than a water splash. Use a long spoon, keep the pot handle turned inward, and if any lands on skin, run it under cool water for 20 minutes.)* Stir in **$300\ \text{g}$** of white sugar in three batches until the liquid turns crystal-clear (no grainy cloudiness!). Turn off the heat and let it cool undisturbed for 15 minutes so it doesn't crack your glass jar or melt the seed grains.
 4. **Suspend & Wait:** Pour the warm syrup into a clean glass jar. Suspend your dried sugar-coated skewer down the center using a clothespin across the rim (keep the tip at least 2 cm off the bottom and sides). Cover loosely with a paper towel to keep dust out.
 5. **Measure Your Harvest:** Over 3–7 days, watch crisp monoclinic sucrose prisms grow right onto the skewer. Pull the skewer out, let it dry overnight, and weigh it (subtracting the skewer's dry tare weight) against your theoretical **$96\ \text{g}$** supersaturation budget! *(Bonus: this is the one chemistry product in the entire book you are genuinely allowed to eat—homemade rock candy!)*
 
@@ -1352,11 +1352,11 @@ If we dissolve **$300\ \text{g}$ of sugar in $100\ \text{mL}$ ($100\ \text{g}$) 
 
 ### 27. Lab 4 — Reaction Kinetics with Effervescent Tablets
 
-In Section 20, we claimed two huge kinetic levers: **temperature** (faster, harder collisions clearing $E_a$) and **surface area** (more exposed solid molecules colliding at once). Let's measure both quantitatively in ten minutes with a pack of plain effervescent antacid tablets (like Alka-Seltzer or generic fizzing vitamin C tablets).
+In Section 20, we claimed two huge kinetic levers: **temperature** (faster, harder collisions clearing $E_a$) and **surface area** (more exposed solid molecules colliding at once). Let's measure both quantitatively in ten minutes with a tube of plain effervescent vitamin C tablets (generic fizzing tablets work great; skip Alka-Seltzer Original, which also contains aspirin).
 
 #### The Chemistry
 
-Each tablet compresses dry **citric acid** ($\ce{H3C6H5O7}$) and dry **sodium bicarbonate** ($\ce{NaHCO3}$) together. While dry, their molecules are locked in solid crystals and cannot collide—the tablet sits peacefully in a foil packet for years. Drop it in water, the solids dissolve into mobile ions, and the reaction takes off immediately:
+Each tablet compresses dry **citric acid** ($\ce{H3C6H5O7}$) and dry **sodium bicarbonate** ($\ce{NaHCO3}$) together (plus the vitamin and flavorings, which just go along for the ride). While dry, their molecules are locked in solid crystals and cannot collide—the tablet sits peacefully in a foil packet for years. Drop it in water, the solids dissolve into mobile ions, and the reaction takes off immediately:
 
 $$\ce{H3C6H5O7(aq) + 3NaHCO3(aq) -> Na3C6H5O7(aq) + 3H2O(l) + 3CO2(g) ^}$$
 
@@ -1817,4 +1817,4 @@ Chemistry rewards curiosity more than perfection. You are going to drop a negati
 
 ---
 
-*© 2026 Sam Posten, ProEnough LLC. This guide is free to read, print, share, and adapt under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0): credit "Sam Posten, ProEnough LLC (proenough.com)" and share any adapted versions under the same license. Latest edition and source: [proenough.com/guides3](https://proenough.com/guides3/) · [github.com/sposten/ChemistryPE](https://github.com/sposten/ChemistryPE).*
+*© 2026 Sam Posten, ProEnough LLC. This guide is free to read, print, share, and adapt under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0): credit "Sam Posten, ProEnough LLC (proenough.com)" and share any adapted versions under the same license. Latest edition and source: [proenough.com/guides](https://proenough.com/guides/) · [github.com/sposten/ChemistryPE](https://github.com/sposten/ChemistryPE).*
